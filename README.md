@@ -10,6 +10,10 @@ A [make.fun](https://make.fun/bounty/u-crisp-walrus-32-the-printer-excuse-open-a
 
 > It printed 40 of 41 pages, then clocked out for happy hour.
 
+## Why this line
+
+The excuse lands because it is a near-miss, not a total failure: 40 of 41 pages printed, so the printer did almost the whole job. The last beat — clocking out for happy hour — gives the machine a worker's attitude, which is what makes a one-line printer excuse feel true instead of just broken.
+
 ## How it works
 
 `main.py` writes the single excuse line to `/output/entry.txt` (59 characters, inside the 1–160 gate), with no trailing newline.
